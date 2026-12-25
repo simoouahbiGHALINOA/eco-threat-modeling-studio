@@ -1,5 +1,5 @@
 {
-  "name": "eco-threat-modeling-studio",
+  "name": "@eco/threat-modeling-studio",
   "version": "1.0.0",
   "private": true,
   "type": "module",
